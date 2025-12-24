@@ -1,0 +1,17 @@
+# C++ compiled files
+*.out
+*.o
+*.exe
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+
+# VS Code local settings
+.vscode/
+
+# OS files
+.DS_Store
